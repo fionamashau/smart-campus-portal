@@ -1,0 +1,20 @@
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  margin: 10px 0;
+}
+
+.login-options label {
+  color: #333;
+}
+
+.forgot-password {
+  text-decoration: none;
+  color: #004080;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
